@@ -2,6 +2,8 @@
 
 A utility library designed to handle dynamic loading and dependency resolution of external C# assemblies. This is crucial for avoiding DLL conflicts in CAD plug-in environments (such as Revit or Rhino) when multiple add-ins reference different versions of shared libraries.
 
+* **Target Framework:** `net10.0`
+
 ---
 
 ## 🌐 DiGi Ecosystem
